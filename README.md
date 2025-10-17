@@ -51,9 +51,10 @@ sales_analysis/
 - PostgreSQL Server
 - A database management tool like Navicat or DBeaver (optional, but recommended).
 
-### 1. Download the Repository 
+### 1. Clone the Repository 
 
 ```bash
+git clone https://github.com/Elimge/sales-activity-py.git
 cd sales_analysis
 ```
 ###  2. Setup the Environment
